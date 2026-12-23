@@ -1,0 +1,22 @@
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
+*.tmp
+
+# ESP-IDF / C / Firmware
+firmware/build/
+firmware/sdkconfig.old
+firmware/managed_components/
+*.o
+*.elf
+*.bin
+*.map
+
+# KiCad (temporários e backups)
+*-backups/
+*.lck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+fp-info-cache
